@@ -2,9 +2,9 @@
 
 # Md. Rafiul Hasan Sazib
 
-**Machine Learning &nbsp; | &nbsp; Computer Vision &nbsp; | &nbsp; Software Engineering**
+**Deep Learning &nbsp; | &nbsp; Machine Learning &nbsp; | &nbsp; Computer Vision &nbsp; | &nbsp; Software Engineering**
 
-BSc in Computer Science and Engineering  
+Computer Science and Engineering Graduate  
 Daffodil International University · Bangladesh
 
 [LinkedIn](https://www.linkedin.com/in/md-rafiul-sazib-khan-42b6893a8/) &nbsp; · &nbsp; [Email](mailto:rafiulsazib12@gmail.com) &nbsp; · &nbsp; [IEEE Xplore](https://ieeexplore.ieee.org/document/11834155)
@@ -15,19 +15,19 @@ Daffodil International University · Bangladesh
 
 ## About Me
 
-I am a recent Computer Science and Engineering graduate from Daffodil International University, Bangladesh, with interests in Machine Learning, Computer Vision and Software Engineering.
+I am a recent Computer Science and Engineering graduate with a strong focus on Deep Learning, Machine Learning and Computer Vision, alongside an interest in Software Engineering.
 
-My undergraduate thesis explored vegetable adulteration detection using multimodal deep learning, integrating visual and sensor-based data with explainable AI techniques.
+My undergraduate thesis explored vegetable adulteration detection through multimodal deep learning, integrating visual and sensor-based data with explainable AI techniques. I have also co-authored an IEEE conference paper on explainable corporate bankruptcy prediction using gradient boosting.
 
-I have also co-authored an IEEE conference paper on explainable corporate bankruptcy prediction using gradient boosting.
+My current work focuses on deep learning architectures, multimodal learning and the development of interpretable AI models for real-world applications.
 
 ## Research Interests
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Computer Vision
+- Deep Learning and Neural Network Architectures
+- Computer Vision and Image Processing
+- Machine Learning and Predictive Analytics
+- Multimodal Learning and Feature Fusion
 - Explainable Artificial Intelligence (XAI)
-- Multimodal Learning
-- Predictive Analytics
 
 ---
 
@@ -83,7 +83,7 @@ The Optuna-optimized LightGBM model achieved the following performance on the 20
 
 #### Research Objective
 
-To investigate the effectiveness of integrating visual information and sensor-based measurements for detecting formalin adulteration in vegetables.
+To investigate the effectiveness of integrating visual information and sensor-based measurements for detecting formalin adulteration in vegetables using multimodal deep learning.
 
 #### Methodology
 
@@ -95,20 +95,21 @@ The research combines RGB vegetable images with formalin-related sensor measurem
 | Vegetable Categories | Tomato, Capsicum, Brinjal |
 | Classification | Fresh and Formalin-treated |
 | Learning Approach | Transfer Learning and Multimodal Learning |
-| Feature Extraction | Convolutional Neural Networks |
+| Feature Extraction | Convolutional Neural Networks (CNNs) |
+| Feature Integration | Multimodal Feature Fusion |
 | Explainability | Grad-CAM, Grad-CAM++ |
 | Validation | Cross-validation and Ablation Studies |
 
-#### Model Architectures
+#### Deep Learning Architectures
 
 `GoogLeNet` `DenseNet121` `VGG19` `MobileNet` `EfficientNetB0`
 
 #### Experimental Evaluation
 
 - Comparative analysis of unimodal and multimodal models
-- Evaluation of model performance and generalization
-- Investigation of individual feature contributions
-- Visual interpretation of model predictions using XAI techniques
+- Evaluation of classification performance and generalization
+- Investigation of individual modality contributions through ablation studies
+- Interpretation of model predictions using explainable AI techniques
 
 ---
 
@@ -119,28 +120,20 @@ The research combines RGB vegetable images with formalin-related sensor measurem
 | **Programming Languages** | C, C++, Python, JavaScript |
 | **Shell Scripting** | Bash |
 | **Machine Learning** | LightGBM, XGBoost, CatBoost |
-| **Deep Learning** | CNNs, Transfer Learning, Multimodal Learning |
-| **Computer Vision** | Image Classification, Preprocessing, Data Augmentation |
+| **Deep Learning** | CNNs, Transfer Learning, Multimodal Learning, Feature Fusion |
+| **CNN Architectures** | GoogLeNet, DenseNet121, VGG19, MobileNet, EfficientNetB0 |
+| **Computer Vision** | Image Classification, Image Preprocessing, Data Augmentation |
 | **Explainable AI** | Grad-CAM, Grad-CAM++ |
 | **Model Optimization** | Optuna |
+| **Model Evaluation** | Cross-validation, Ablation Studies, Performance Metrics |
 | **Web Development** | HTML5, CSS3, React.js |
 | **Database** | SQL |
 | **Version Control** | Git, GitHub |
 
 ---
 
-## Academic Background
+## Education
 
 **Bachelor of Science in Computer Science and Engineering**  
 Daffodil International University  
 Bangladesh
-
----
-
-<div align="center">
-
-### Professional Contact
-
-[LinkedIn](https://www.linkedin.com/in/md-rafiul-sazib-khan-42b6893a8/) &nbsp; | &nbsp; [Email](mailto:rafiulsazib12@gmail.com) &nbsp; | &nbsp; [IEEE Xplore](https://ieeexplore.ieee.org/document/11834155)
-
-</div>
